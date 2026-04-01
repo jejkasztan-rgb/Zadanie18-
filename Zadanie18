@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<title>Przykład jQuery</title>
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+<style>
+body{
+    font-family: Arial;
+    text-align: center;
+    margin-top: 40px;
+}
+#box{
+    width:100px;
+    height:100px;
+    background-color:red;
+    position:relative;
+    margin:20px auto;
+}
+#panel{
+    padding:20px;
+    background:#ddd;
+    display:none;
+    margin-top:10px;
+}
+button{
+    margin:5px;
+    padding:10px 15px;
+}
+</style>
+<script>
+$(document).ready(function(){
+
+    $("#hideBtn").click(function(){
+        $("#text").hide();
+    });
+
+    $("#showBtn").click(function(){
+        $("#text").show();
+    });
+
+    $("#fadeBtn").click(function(){
+        $("#box").fadeOut();
+    });
+
+    $("#slideBtn").click(function(){
+        $("#panel").slideToggle();
+    });
+
+    $("#animateBtn").click(function(){
+        $("#box").animate({
+            left: '200px',
+            height: '150px',
+            width: '150px',
+            opacity: '0.5'
+        });
+    });
+
+});
+</script>
+</head>
+<body>
+<h1>Przykłady operacji jQuery</h1>
+<p id="text">To jest przykładowy tekst.</p>
+<button id="hideBtn">Ukryj tekst</button>
+<button id="showBtn">Pokaż tekst</button>
+<br><br>
+
+<button id="fadeBtn">Znikanie kwadratu</button>
+<button id="slideBtn">Panel slide</button>
+<button id="animateBtn">Animacja</button>
+
+<div id="panel">To jest wysuwany panel.</div>
+<div id="box"></div>
+<h2>Opis operacji</h2>
+
+<p><b>hide()</b> – ukrywa element HTML.</p>
+<p><b>show()</b> – pokazuje wcześniej ukryty element.</p>
+<p><b>fadeOut()</b> – powoduje stopniowe znikanie elementu.</p>
+<p><b>slideToggle()</b> – wysuwa lub chowa element.</p>
+<p><b>animate()</b> – wykonuje animację zmieniając właściwości CSS elementu.</p>
+
+</body>
+</html>
+</html>
